@@ -1,0 +1,51 @@
+SITE DÉMO BOULANGERIE (version UI UX Pro Max)
+=============================================
+
+C'est un site de démonstration à montrer aux boulangeries, pâtisseries et autres commerces gourmands (15 métiers).
+Tout se change sans toucher au code, avec un panneau de réglages caché.
+Il a été refait de zéro avec le skill « ui-ux-pro-max ». L'ancien site démo (dossier « Site démo boulangerie ») n'a pas été touché.
+
+
+OUVRIR LE SITE
+--------------
+- Double-clic sur « Ouvrir le site ».
+- Pour le montrer à un commerçant : double-clic sur « Ouvrir en mode présentation ».
+  Le bouton des réglages et la mention « commerce fictif » sont alors cachés.
+
+
+OUVRIR LES RÉGLAGES
+-------------------
+- Bouton rond avec une roue, en bas à droite du site.
+- En mode présentation (le bouton est caché) :
+  touche 5 fois de suite « © » tout en bas du site, ou tape le mot  panneau  au clavier.
+
+Sur ordinateur, les réglages s'ouvrent à droite et un aperçu du site (téléphone, tablette ou ordinateur) s'affiche à gauche.
+Sur téléphone, les réglages prennent tout l'écran ; le bouton « Voir le site » les range en bas.
+
+
+CE QUI SE RÈGLE
+---------------
+Commerces enregistrés (plusieurs, changement en un toucher, dupliquer, exporter, importer),
+identité, couleurs et polices, 4 packs d'animation, photos et vidéo, tous les textes, annonces,
+catégories, produits (prix, badges, mise en avant), services, avis, horaires et congés,
+réseaux sociaux, ordre des parties du site, aperçu et mode présentation.
+
+Une information laissée vide disparaît proprement : pas de trou, pas de titre seul.
+Le site est déjà complet avec : un nom, une photo, quelques produits, une adresse, un téléphone et des horaires.
+
+
+OÙ C'EST ENREGISTRÉ
+-------------------
+Dans le navigateur de cet ordinateur (Edge ou Chrome), tout seul, à chaque changement.
+Pour emporter tes commerces ailleurs : Réglages › Commerces enregistrés › Exporter, puis Importer sur l'autre appareil.
+Vider l'historique « cookies et données de sites » du navigateur efface aussi les commerces : pense à exporter avant.
+
+Les 3 commerces d'exemple sont fictifs. Les numéros de téléphone sont des numéros réservés aux fictions.
+
+
+À SAVOIR
+--------
+- Les polices viennent d'Internet (Bunny Fonts, sans pistage). Sans Internet, une police proche s'affiche.
+- Les photos d'exemple viennent de Pexels (utilisation libre).
+- Pour l'ouvrir sur un téléphone, il faudra le mettre en ligne (ce n'est pas encore fait).
+- Le choix des couleurs, des polices et des animations vient du skill : voir le dossier « design-system ».
